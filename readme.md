@@ -46,17 +46,15 @@ O projeto foi construído inteiramente com tecnologias web nativas, sem dependê
 
 ## 🚀 Como Executar
 
-O projeto roda inteiramente no lado do cliente (client-side). Para executá-lo, você só precisa de um navegador de internet atualizado.
+Embora o projeto já esteja [hospedado aqui](https://casterlumos.github.io/Topologia-das-n-Equidissec--es/), você também pode executá-lo localmente na sua máquina (client-side), sem precisar de internet ou banco de dados.
 
 1. Clone o repositório:
    ```bash
-   git clone [https://github.com/SEU_USUARIO/NOME_DO_REPOSITORIO.git](https://github.com/SEU_USUARIO/NOME_DO_REPOSITORIO.git)
+   git clone [https://github.com/SEU_USUARIO/Topologia-das-n-Equidissec--es.git](https://github.com/SEU_USUARIO/Topologia-das-n-Equidissec--es.git)
    ```
 2. Navegue até a pasta do projeto e abra o arquivo `index.html` em qualquer navegador (Chrome, Firefox, Edge, Safari):
    ```bash
    # Usuários de Linux/macOS podem usar o terminal:
    open index.html
    ```
-*(Alternativa: Você pode utilizar extensões como o "Live Server" do VS Code para hospedar localmente durante o desenvolvimento).*
 
-```
