@@ -1,4 +1,3 @@
-```markdown
 # Análise Dinâmica de Equidissecções (Teorema de Monsky)
 
 Este repositório contém uma ferramenta computacional interativa desenvolvida para explorar e visualizar o problema das equidissecções em polígonos, com foco no **Teorema de Monsky**. 
